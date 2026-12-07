@@ -62,3 +62,5 @@
 [2026-11-14. higher algebra](2026-11-14/)
 
 [2026-11-20. sieves and covers](2026-11-20/)
+
+[2026-12-07. analytic geometry](2026-12-07/)
