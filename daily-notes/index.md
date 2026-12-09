@@ -64,3 +64,5 @@
 [2026-11-20. sieves and covers](2026-11-20/)
 
 [2026-12-07. analytic geometry](2026-12-07/)
+
+[2026-12-09. affinoid field](2026-12-09/)
